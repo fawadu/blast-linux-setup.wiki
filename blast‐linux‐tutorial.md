@@ -2,6 +2,12 @@
 ```
 mamba create -n blast -c bioconda -c conda-forge blast
 ```
+
+### Activate the Environment
+```
+mamba activate blast
+```
+
 ### To check successful installation
 ```
 blastn -version
