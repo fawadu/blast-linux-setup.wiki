@@ -24,7 +24,7 @@ makeblastdb -in nucl.fna -out nucl_db -dbtype nucl
 ```
 
 ### Run your query (nucl) against the database (nucl)
-##### Make sure that both the database and query should have nucleotide sequence
+##### Ensure that both the database and query should have nucleotide sequence; switch to blastp for protein sequences
 ```
 blastn -query Ice_nuc.fasta -db Ice_nucleation_db.fasta -word_size 6 -out Ice_nuc_blast.txt -evalue 1e-5 -outfmt "6 qseqid sseqid pident length mismatch gapopen qlen qstart qend slen sstart send evalue bitscore"
 ```
