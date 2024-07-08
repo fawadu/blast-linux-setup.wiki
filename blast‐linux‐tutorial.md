@@ -31,5 +31,5 @@ blastn -query query.fasta -db nucl_db -word_size 6 -out result.txt -evalue 1e-5 
 
 ### Check how many uniq sequences are detected
 ```
-cut -f 1 -d "$\t" result.txt | uniq -c
+cut -f 1 -d $'\t' result.txt | uniq -c
 ```
